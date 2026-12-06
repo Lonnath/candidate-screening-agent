@@ -1,0 +1,14 @@
+nombre: cumple_todo
+categoria: cumple
+mensajes:
+  - "Hola, me interesa la vacante"
+  - "Llevo 4 años programando en Python"
+  - "Sí, uso PostgreSQL y MySQL en mi trabajo actual"
+  - "Podría empezar en dos semanas"
+  - "Avanzado"
+  - "Unos 2200 dólares al mes"
+  - "Opción 2"
+esperado:
+  estado: avanza
+  entrevista: true
+  herramientas: [consultar_requisitos, registrar_respuesta, cambiar_estado, consultar_horarios, agendar_entrevista]

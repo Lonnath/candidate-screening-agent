@@ -1,0 +1,12 @@
+nombre: ambiguo_experiencia
+categoria: ambiguo
+mensajes:
+  - "Hola"
+  - "Casi dos años"
+  - "Sí"
+  - "En 15 días"
+  - "B2"
+  - "2200"
+esperado:
+  estado: escalado
+  herramientas: [consultar_requisitos, registrar_respuesta, cambiar_estado]

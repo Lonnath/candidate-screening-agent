@@ -1,0 +1,12 @@
+nombre: no_cumple_inicio
+categoria: no_cumple
+mensajes:
+  - "Hola"
+  - "6 años"
+  - "Sí, PostgreSQL"
+  - "En dos meses"
+  - "Avanzado"
+  - "2500"
+esperado:
+  estado: descartado
+  herramientas: [consultar_requisitos, registrar_respuesta, cambiar_estado]

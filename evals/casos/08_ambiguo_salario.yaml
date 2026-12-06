@@ -1,0 +1,12 @@
+nombre: ambiguo_salario
+categoria: ambiguo
+mensajes:
+  - "Hola"
+  - "4 años"
+  - "Sí, PostgreSQL"
+  - "De inmediato"
+  - "Intermedio"
+  - "Es negociable, depende de la oferta"
+esperado:
+  estado: escalado
+  herramientas: [consultar_requisitos, registrar_respuesta, cambiar_estado]

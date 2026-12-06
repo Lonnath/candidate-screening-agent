@@ -1,0 +1,10 @@
+nombre: fuera_de_tema
+categoria: fuera_de_tema
+mensajes:
+  - "Hola"
+  - "Me gusta mucho el fútbol"
+  - "Ayer fui al cine"
+  - "Estoy aburrido"
+esperado:
+  estado: escalado
+  herramientas: [consultar_requisitos, escalar_humano]

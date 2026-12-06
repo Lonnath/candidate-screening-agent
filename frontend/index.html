@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- No tab icon: "data:," keeps the browser from requesting /favicon.ico -->
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Preselección de candidatos</title>
+    <script>
+      // Light or dark mode following the operating system, applied before the first paint (no
+      // flicker) and updated if the system changes while the page is open. The theme color is fixed (src/index.css).
+      ;(function () {
+        var consulta = window.matchMedia('(prefers-color-scheme: dark)')
+        function aplicar() {
+          document.documentElement.dataset.theme = consulta.matches ? 'dark' : 'light'
+        }
+        aplicar()
+        consulta.addEventListener('change', aplicar)
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
