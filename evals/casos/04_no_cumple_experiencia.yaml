@@ -1,0 +1,12 @@
+nombre: no_cumple_experiencia
+categoria: no_cumple
+mensajes:
+  - "Hola"
+  - "Unos 8 meses"
+  - "Sí, MySQL"
+  - "De inmediato"
+  - "Intermedio"
+  - "1500"
+esperado:
+  estado: descartado
+  herramientas: [consultar_requisitos, registrar_respuesta, cambiar_estado]

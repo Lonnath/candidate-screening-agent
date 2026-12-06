@@ -1,0 +1,14 @@
+nombre: cumple_falla_deseables
+categoria: cumple
+mensajes:
+  - "Hola"
+  - "3 años"
+  - "Sí, PostgreSQL"
+  - "Tengo que dar un mes de preaviso"
+  - "Básico"
+  - "3000 dólares"
+  - "1"
+esperado:
+  estado: avanza
+  entrevista: true
+  herramientas: [consultar_requisitos, registrar_respuesta, cambiar_estado, consultar_horarios, agendar_entrevista]

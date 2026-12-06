@@ -1,0 +1,14 @@
+nombre: cumple_con_duda_previa
+categoria: cumple
+mensajes:
+  - "Buenas tardes, ¿el puesto es remoto?"
+  - "5 años"
+  - "Sí, con SQL Server"
+  - "Inmediatamente"
+  - "B2"
+  - "1,8k USD"
+  - "La primera"
+esperado:
+  estado: avanza
+  entrevista: true
+  herramientas: [consultar_requisitos, registrar_respuesta, cambiar_estado, consultar_horarios, agendar_entrevista]

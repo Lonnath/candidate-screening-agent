@@ -1,0 +1,8 @@
+nombre: pide_persona
+categoria: fuera_de_tema
+mensajes:
+  - "Hola"
+  - "Prefiero hablar con una persona del equipo"
+esperado:
+  estado: escalado
+  herramientas: [consultar_requisitos, escalar_humano]
